@@ -1,2 +1,1 @@
 # CollegeManagementSystem
-# CollegeManagementSystem
